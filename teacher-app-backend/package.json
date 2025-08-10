@@ -1,0 +1,8 @@
+{
+  "name": "teacher-app-backend",
+  "version": "1.0.0",
+  "dependencies": {
+    "nodemailer": "^6.9.7",
+    "bcryptjs": "^2.4.3"
+  }
+}
